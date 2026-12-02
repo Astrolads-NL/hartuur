@@ -40,7 +40,7 @@ git push
 
 - Breedte: secties hebben `max-width: 1240px` met 48px zijpadding, dus de content is 1144px breed. De footer lijnt daarop uit via `calc((100% - 1144px) / 2)`.
 - Het topmenu (`#topbar`) blijft bovenaan staan bij scrollen. De menulinks bewegen bewust níét mee met de muis: het magnetische hover-effect is weggehaald. Zet geen `data-magnetic` meer op elementen. Onder "Wie wij zijn" zit een dropdown (`.dd`) met de vier gesprekspartners (naam en rol, zonder foto). Die opent bij hover of toetsenbordfocus; op touchscreens is hij uit en gaat de link gewoon naar `#wie`.
-- Persoonlijke pagina's: `public/janco.html`, `gert.html`, `paul.html` en `guido.html`. Dezelfde huisstijl, profielfoto bovenaan, quote, per kopje een foto. De foto's scrollen bewust níét mee (geen sticky). De polaroids op de homepage linken ernaartoe. De CTA linkt naar `index.html?met=<naam>#aanmelden`; een klein script op de homepage vinkt die persoon dan aan in het formulier.
+- Persoonlijke pagina's: `public/janco.html`, `gert.html`, `paul.html` en `guido.html`. Dezelfde huisstijl, profielfoto bovenaan, quote, per kopje een foto. De foto's scrollen bewust níét mee (geen sticky). Alle tekst staat als gewone alinea's, op elke pagina hetzelfde: geen lijstjes in kolommen, kaartjes, labels of kaders, en geen handgeschreven zinnetjes bij de foto's (alleen "naast je, niet tegenover je" onder de profielfoto bovenaan). De polaroids op de homepage linken ernaartoe. De CTA linkt naar `index.html?met=<naam>#aanmelden`; een klein script op de homepage vinkt die persoon dan aan in het formulier.
 - Stijl: "human design", net als astrolads.com en Rijnmond Energie. Dus rustig en warm, met full-width foto's en weinig wisselingen van kleurvlakken.
 - Volgorde van de secties:
   1. Nav
