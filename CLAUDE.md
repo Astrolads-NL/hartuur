@@ -4,9 +4,9 @@ Website voor **Hartuur**, een klant van Astrolads. Op de pagina vragen mensen ee
 
 ## Stack
 
-- Alles staat in één statisch bestand, `index.html`, met inline styles en kleine `<style>`- en `<script>`-blokken. De foto's staan in `images/`. Er is geen build en geen npm.
-- Hosting: het Netlify-project `hartuur` op https://hartuur.netlify.app. Dat is gekoppeld aan GitHub `Astrolads-NL/hartuur`, branch `main`. Elke push naar `main` gaat binnen een paar seconden automatisch live. `netlify.toml` publiceert de root (`publish = "."`).
-- Lokaal bekijken: `open index.html`. Het formulier werkt alleen op Netlify.
+- Alles staat in één statisch bestand, `public/index.html`, met inline styles en kleine `<style>`- en `<script>`-blokken. De foto's staan in `public/images/`. Er is geen build en geen npm.
+- Hosting: het Netlify-project `hartuur` op https://hartuur.netlify.app. Dat is gekoppeld aan GitHub `Astrolads-NL/hartuur`, branch `main`. Elke push naar `main` gaat binnen een paar seconden automatisch live. `netlify.toml` publiceert alleen de map `public/` (`publish = "public"`). Dit bestand en `netlify.toml` komen dus niet online.
+- Lokaal bekijken: `open public/index.html`. Het formulier werkt alleen op Netlify.
 
 ## Live zetten
 
@@ -20,7 +20,7 @@ git push
 
 - Het formulier heet `hartuur-aanvraag`.
 - Velden: `naam`, `email`, `telefoon` (die drie zijn verplicht), `vraag` en `wie[]` (checkboxes voor de vier heren of "Geen voorkeur"). Er is een honeypot-veld `bot-field` tegen spam.
-- Het script onderaan `index.html` verstuurt het formulier via `fetch('/')`, url-encoded, en toont daarna in het formulier zelf "Dank je wel!".
+- Het script onderaan `public/index.html` verstuurt het formulier via `fetch('/')`, url-encoded, en toont daarna in het formulier zelf "Dank je wel!".
 - Form detection staat aan in Netlify. Inzendingen vind je onder Netlify → Forms, mailmeldingen stel je in onder Forms → Submission notifications.
 - Omdat het veld `email` heet, wordt de afzender bij een mailmelding automatisch het Reply-To-adres.
 
