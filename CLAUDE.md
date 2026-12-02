@@ -1,0 +1,77 @@
+# Hartuur — one-pager
+
+Website voor **Hartuur**, een klant van Astrolads. Op de pagina vragen mensen een gesprek van een uur aan met een van vier gesprekspartners: Janco Alblas, Gert van Santen, Paul Wisman en Guido Rijnja. Het belangrijkste doel van de pagina is dat bezoekers het aanvraagformulier invullen.
+
+## Stack
+
+- Alles staat in één statisch bestand, `public/index.html`, met inline styles en kleine `<style>`- en `<script>`-blokken. De foto's staan in `public/images/`. Er is geen build en geen npm.
+- Hosting: het Netlify-project `hartuur` op https://hartuur.netlify.app. Dat is gekoppeld aan GitHub `Astrolads-NL/hartuur`, branch `main`. Elke push naar `main` gaat binnen een paar seconden automatisch live. `netlify.toml` publiceert alleen de map `public/` (`publish = "public"`). Dit bestand en `netlify.toml` komen dus niet online.
+- Lokaal bekijken: `open public/index.html`. Het formulier werkt alleen op Netlify.
+
+## Live zetten
+
+```
+git add .
+git commit -m "Omschrijving"
+git push
+```
+
+## Formulier (Netlify Forms)
+
+- Het formulier heet `hartuur-aanvraag`.
+- Velden: `naam`, `email`, `telefoon` (die drie zijn verplicht), `vraag` en `wie[]` (checkboxes voor de vier heren of "Geen voorkeur"). Er is een honeypot-veld `bot-field` tegen spam.
+- Het script onderaan `public/index.html` verstuurt het formulier via `fetch('/')`, url-encoded, en toont daarna in het formulier zelf "Dank je wel!".
+- Form detection staat aan in Netlify. Inzendingen vind je onder Netlify → Forms, mailmeldingen stel je in onder Forms → Submission notifications.
+- Omdat het veld `email` heet, wordt de afzender bij een mailmelding automatisch het Reply-To-adres.
+
+## Ontwerp
+
+- Fonts (Google Fonts): Newsreader voor koppen, Hanken Grotesk voor tekst en Caveat voor de handgeschreven notities.
+- Kleuren:
+
+  | Gebruik | Naam | Kleur |
+  |---|---|---|
+  | Achtergrond | Ivoor | `#F7F4EE` |
+  | Tekst | Inkt | `#1F2A31` |
+  | Knoppen en CTA | Terracotta | `#A65A3A` |
+  | Accent | Bruin | `#8A6A55` |
+  | Formuliersectie | Zand | `#EFE8DC` |
+  | Footer | Donker | `#24323C` |
+
+- Breedte: secties hebben `max-width: 1240px` met 48px zijpadding, dus de content is 1144px breed. De footer lijnt daarop uit via `calc((100% - 1144px) / 2)`.
+- Het topmenu (`#topbar`) blijft bovenaan staan bij scrollen. De menulinks hebben een subtiel magnetisch hover-effect: elk element met `data-magnetic` beweegt een paar pixels naar de cursor. Dat staat uit op touchscreens en bij prefers-reduced-motion.
+- Stijl: "human design", net als astrolads.com en Rijnmond Energie. Dus rustig en warm, met full-width foto's en weinig wisselingen van kleurvlakken.
+- Volgorde van de secties:
+  1. Nav
+  2. Hero met de schets van de stoelen
+  3. Bomenfoto
+  4. "Waar loop jij mee rond?" met vier bubbels
+  5. Bergenfoto met quote
+  6. "Met wie praat je?" met polaroids van de vier heren
+  7. "Zo werkt het"
+  8. Bladfoto
+  9. "Wij geloven in de kracht van een goed gesprek", met het boek en de lijstjes wel/niet
+  10. "Vraag jouw Hartuur aan", met prijzen en formulier
+  11. Footer
+- Prijzen: €250 voor particulieren en €302,50 voor bedrijven, bedrijfsprijs met "(incl. btw)". Prijzen voor consumenten staan altijd inclusief btw. Er staat bewust geen duoprijs op de site.
+
+## Bewuste keuzes (niet terugdraaien zonder te overleggen)
+
+- Geen kleine grijze labels boven de secties en geen nummering (01, 02, ...) bij de stappen.
+- De vraag-bubbels staan rustig uitgelijnd, niet scheef of verspringend.
+- De motto's van de gesprekspartners staan niet op de homepage.
+- De CTA-tekst is overal "Vraag jouw Hartuur aan!".
+
+## Nog open
+
+- [ ] WhatsApp-nummers van de vier heren. De links "App met …" en "Stuur een WhatsApp" zijn nu placeholders naar `#aanmelden` of `#wie`. Het wordt `https://wa.me/316…`.
+- [ ] Definitief mailadres van Hartuur. In de footer staat nu `contact@hethartgesprek.nl`. Zet de mailmelding van het formulier naar dat adres; de ontvanger moet de bevestigingsmail van Netlify accepteren.
+- [ ] Footer: `[telefoonnummer] · [plaats]` invullen en de privacyverklaring linken. Die pagina bestaat nog niet.
+- [ ] De originele landschapsfoto's in hoge resolutie.
+- [ ] Bij livegang:
+  - `<meta name="robots" content="noindex, nofollow">` weghalen
+  - `<title>Hartuur — mockup</title>` vervangen
+  - meta description, favicon en OG-beeld toevoegen
+  - eigen domein koppelen in Netlify
+- [ ] Mobiel is nog niet apart geoptimaliseerd: 48px zijmarge en grote koppen op kleine schermen.
+- [ ] Nakijken of de zin "Kies je er twee? Dan wordt het een duo-gesprek." blijft, nu er geen duoprijs meer op de site staat.
