@@ -63,11 +63,14 @@ git push
 - De motto's van de gesprekspartners staan niet op de homepage.
 - De CTA-tekst is overal "Vraag jouw Hartuur aan!".
 
+## Footer
+
+- Alleen: logo, slogan, `info@hartuur.nl` en "© 2026 Hartuur". Bewust geen telefoonnummer, plaats of privacyverklaring.
+
 ## Nog open
 
 - [ ] WhatsApp-nummers van de vier heren. De links "App met …" en "Stuur een WhatsApp" zijn nu placeholders naar `#aanmelden` of `#wie`. Het wordt `https://wa.me/316…`.
-- [ ] Definitief mailadres van Hartuur. In de footer staat nu `contact@hethartgesprek.nl`. Zet de mailmelding van het formulier naar dat adres; de ontvanger moet de bevestigingsmail van Netlify accepteren.
-- [ ] Footer: `[telefoonnummer] · [plaats]` invullen en de privacyverklaring linken. Die pagina bestaat nog niet.
+- [ ] Mailadres is `info@hartuur.nl` (staat in de footer). Zet de mailmelding van het formulier naar dat adres; de ontvanger moet de bevestigingsmail van Netlify accepteren.
 - [ ] De originele landschapsfoto's in hoge resolutie.
 - [ ] Bij livegang:
   - `<meta name="robots" content="noindex, nofollow">` weghalen
