@@ -72,10 +72,8 @@ git push
 - [ ] WhatsApp-nummers van de vier heren. De links "App met …" en "Stuur een WhatsApp" zijn nu placeholders naar `#aanmelden` of `#wie`. Het wordt `https://wa.me/316…`.
 - [ ] Mailadres is `info@hartuur.nl` (staat in de footer). Zet de mailmelding van het formulier naar dat adres; de ontvanger moet de bevestigingsmail van Netlify accepteren.
 - [ ] De originele landschapsfoto's in hoge resolutie.
-- [ ] Bij livegang:
-  - `<meta name="robots" content="noindex, nofollow">` weghalen
-  - `<title>Hartuur — mockup</title>` vervangen
-  - meta description, favicon en OG-beeld toevoegen
-  - eigen domein koppelen in Netlify
+- [x] Klaar voor livegang: `noindex` weg, echte titel, meta description, OG-tags (titel/omschrijving) en een eenvoudige favicon (terracotta rondje met een H) op alle pagina's.
+- [ ] Deelplaatje (`og:image`) toevoegen zodra het domein vastligt; dat moet een volledige URL zijn.
+- [ ] Eigen domein koppelen in Netlify: www.hartuur.nl als primary, A-record `@` → 75.2.60.5, CNAME `www` → hartuur.netlify.app. MX/TXT-records voor de mail laten staan.
 - [ ] Mobiel is nog niet apart geoptimaliseerd: 48px zijmarge en grote koppen op kleine schermen.
 - [ ] Nakijken of de zin "Kies je er twee? Dan wordt het een duo-gesprek." blijft, nu er geen duoprijs meer op de site staat.
