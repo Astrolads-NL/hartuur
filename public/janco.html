@@ -10,7 +10,8 @@
 <meta property="og:site_name" content="Hartuur">
 <meta property="og:title" content="Janco Alblas — Hartuur">
 <meta property="og:description" content="Janco Alblas, traumagericht begeleider. Een warme en toegewijde aanwezigheid.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Ccircle cx=%2232%22 cy=%2232%22 r=%2232%22 fill=%22%23A65A3A%22/%3E%3Ctext x=%2232%22 y=%2244%22 text-anchor=%22middle%22 font-family=%22Georgia,serif%22 font-size=%2236%22 fill=%22%23F7F4EE%22%3EH%3C/text%3E%3C/svg%3E">
+<link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&amp;family=Caveat:wght@500&amp;display=swap" rel="stylesheet">
@@ -23,7 +24,7 @@ a{color:#1F2A31}a:hover{color:#2F4A5C}
 .topbar{position:sticky;top:0;z-index:50;background:rgba(247,244,238,.88);-webkit-backdrop-filter:saturate(1.4) blur(12px);backdrop-filter:saturate(1.4) blur(12px);transition:box-shadow .3s ease}
 .topbar.is-scrolled{box-shadow:0 1px 0 rgba(31,42,49,.08),0 8px 24px rgba(31,42,49,.05)}
 .topbar header{max-width:1240px;margin:0 auto;padding:18px 48px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px}
-.logo{font-family:'Newsreader',Georgia,serif;font-size:28px;line-height:1;text-decoration:none}
+.logo{display:inline-flex;align-items:center;gap:10px;font-family:'Newsreader',Georgia,serif;font-size:28px;line-height:1;text-decoration:none}
 .topbar nav{display:flex;flex-wrap:wrap;align-items:center;gap:32px;font-size:15px;font-weight:500}
 .topbar nav a{text-decoration:none}
 .knop{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:6px;background:#A65A3A;color:#fff!important;text-decoration:none;font-weight:600}
@@ -171,11 +172,11 @@ footer{background:#24323C;padding:56px max(48px,calc((100% - 1144px) / 2)) 52px;
 #topbar.open .hamb span:nth-child(2){opacity:0}
 #topbar.open .hamb span:nth-child(3){transform:rotate(-45deg)}
 @media (max-width:760px){
-  #topbar header{padding:10px 20px!important;flex-wrap:nowrap!important}
+  #topbar header{padding:10px 24px!important;flex-wrap:nowrap!important}
   .hamb{display:inline-flex}
   #hoofdnav{display:none!important}
   #topbar.open{box-shadow:0 1px 0 rgba(31,42,49,.08),0 16px 32px rgba(31,42,49,.10)}
-  #topbar.open #hoofdnav{display:flex!important;position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch!important;gap:0!important;padding:4px 20px 24px;background:#F7F4EE;border-top:1px solid rgba(31,42,49,.08);max-height:calc(100vh - 64px);overflow-y:auto}
+  #topbar.open #hoofdnav{display:flex!important;position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch!important;gap:0!important;padding:4px 24px 24px;background:#F7F4EE;border-top:1px solid rgba(31,42,49,.08);max-height:calc(100vh - 64px);overflow-y:auto}
   #topbar.open #hoofdnav > a:not(:last-child),#topbar.open #hoofdnav .dd-kop{display:flex!important;align-items:center;min-height:54px;font-size:18px;border-bottom:1px solid rgba(31,42,49,.10)}
   #topbar.open #hoofdnav .nav-link{display:flex!important}
   #topbar.open .dd{display:block!important}
@@ -212,7 +213,7 @@ footer{background:#24323C;padding:56px max(48px,calc((100% - 1144px) / 2)) 52px;
 
 <div id="topbar" class="topbar">
 <header>
-  <a href="index.html" class="logo">Hartuur</a>
+  <a href="index.html" class="logo" aria-label="Hartuur"><img src="images/hartuur-beeldmerk.png" alt="" width="32" height="32" style="display:block;width:32px;height:32px;flex:none">Hartuur</a>
   <button class="hamb" type="button" aria-label="Menu openen" aria-expanded="false" aria-controls="hoofdnav"><span></span><span></span><span></span></button>
   <nav id="hoofdnav" aria-label="Hoofdmenu">
     <a class="nav-link" href="index.html#hoe">Hoe het werkt</a>
@@ -301,7 +302,7 @@ footer{background:#24323C;padding:56px max(48px,calc((100% - 1144px) / 2)) 52px;
 </section>
 
 <footer>
-  <span style="font-family:'Newsreader',Georgia,serif;font-size:27px;color:#F2EDE4">Hartuur</span>
+  <span style="display:inline-flex;align-items:center;gap:10px;font-family:'Newsreader',Georgia,serif;font-size:27px;color:#F2EDE4"><img src="images/hartuur-beeldmerk-ivoor.png" alt="" width="28" height="28" style="display:block;width:28px;height:28px;flex:none">Hartuur</span>
   <span style="font-family:'Newsreader',Georgia,serif;font-style:italic;font-size:18px;color:#F2EDE4">Een uur. Een vraag. Een nieuwe blik.</span>
   <a href="mailto:info@hartuur.nl" style="color:#F2EDE4">info@hartuur.nl</a>
   <span>© 2026 Hartuur</span>
