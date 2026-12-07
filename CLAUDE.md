@@ -67,6 +67,12 @@ git push
 
 - Alleen: logo, slogan, `info@hartuur.nl` en "© 2026 Hartuur". Bewust geen telefoonnummer, plaats of privacyverklaring.
 
+## Mobiel (≤ 760px)
+
+- Topbar: logo links, hamburgermenu (`.hamb`) rechts. Het menu (`#hoofdnav`) klapt open onder de topbar, met de vier gesprekspartners direct zichtbaar onder "Wie wij zijn". Sluit bij klik op een link, Escape of breder scherm.
+- De mobiele regels staan per pagina in een `@media (max-width:760px)`-blok onderaan de `<style>`, met `m-`-classes op de homepage (`m-sec`, `m-foto`, `m-berg-q`, `m-boek`, ...). Omdat de homepage inline styles heeft, gebruiken die regels `!important`.
+- Zijmarge 24px. Bomen- en bladfoto 190px hoog. Quote in de bergenfoto verticaal gecentreerd. Boek gecentreerd. Polaroids van de heren zonder verspringing.
+
 ## Nog open
 
 - [ ] WhatsApp-nummers van de vier heren. De links "App met …" en "Stuur een WhatsApp" zijn nu placeholders naar `#aanmelden` of `#wie`. Het wordt `https://wa.me/316…`.
@@ -75,5 +81,4 @@ git push
 - [x] Klaar voor livegang: `noindex` weg, echte titel, meta description, OG-tags (titel/omschrijving) en een eenvoudige favicon (terracotta rondje met een H) op alle pagina's.
 - [ ] Deelplaatje (`og:image`) toevoegen zodra het domein vastligt; dat moet een volledige URL zijn.
 - [ ] Eigen domein koppelen in Netlify: www.hartuur.nl als primary, A-record `@` → 75.2.60.5, CNAME `www` → hartuur.netlify.app. MX/TXT-records voor de mail laten staan.
-- [ ] Mobiel is nog niet apart geoptimaliseerd: 48px zijmarge en grote koppen op kleine schermen.
 - [ ] Nakijken of de zin "Kies je er twee? Dan wordt het een duo-gesprek." blijft, nu er geen duoprijs meer op de site staat.

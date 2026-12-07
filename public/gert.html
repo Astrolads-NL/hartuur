@@ -133,7 +133,6 @@ footer{background:#24323C;padding:56px max(48px,calc((100% - 1144px) / 2)) 52px;
 @media (max-width:900px){
   .wrap,.topbar header{padding-left:24px;padding-right:24px}
   .topbar nav{gap:20px}
-  .topbar nav .nav-link{display:none}
   .hero,.blok,.blok.flip{grid-template-columns:minmax(0,1fr);gap:48px}
   .hero-foto{justify-self:start;max-width:340px;order:-1}
   .blok{padding:72px 0}
@@ -162,6 +161,51 @@ footer{background:#24323C;padding:56px max(48px,calc((100% - 1144px) / 2)) 52px;
 .dd-rol{display:block;font-family:'Newsreader',Georgia,serif;font-style:italic;font-size:14px;line-height:1.3;color:#7A5B48}
 @media (hover:none){.dd-menu{display:none}}
 @media (prefers-reduced-motion:reduce){.dd-menu,.dd-kop svg{transition:none}}
+
+/* ===== Mobiel: hamburgermenu ===== */
+.hamb{display:none;align-items:center;justify-content:center;width:44px;height:44px;margin:0 -10px 0 0;padding:0;border:0;background:none;cursor:pointer;color:#1F2A31}
+.hamb span{display:block;position:absolute;width:22px;height:2px;border-radius:2px;background:currentColor;transition:transform .25s ease,opacity .2s ease}
+.hamb span:nth-child(1){transform:translateY(-7px)}.hamb span:nth-child(3){transform:translateY(7px)}
+.hamb{position:relative}
+#topbar.open .hamb span:nth-child(1){transform:rotate(45deg)}
+#topbar.open .hamb span:nth-child(2){opacity:0}
+#topbar.open .hamb span:nth-child(3){transform:rotate(-45deg)}
+@media (max-width:760px){
+  #topbar header{padding:10px 20px!important;flex-wrap:nowrap!important}
+  .hamb{display:inline-flex}
+  #hoofdnav{display:none!important}
+  #topbar.open{box-shadow:0 1px 0 rgba(31,42,49,.08),0 16px 32px rgba(31,42,49,.10)}
+  #topbar.open #hoofdnav{display:flex!important;position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch!important;gap:0!important;padding:4px 20px 24px;background:#F7F4EE;border-top:1px solid rgba(31,42,49,.08);max-height:calc(100vh - 64px);overflow-y:auto}
+  #topbar.open #hoofdnav > a:not(:last-child),#topbar.open #hoofdnav .dd-kop{display:flex!important;align-items:center;min-height:54px;font-size:18px;border-bottom:1px solid rgba(31,42,49,.10)}
+  #topbar.open #hoofdnav .nav-link{display:flex!important}
+  #topbar.open .dd{display:block!important}
+  #topbar.open .dd-kop svg{display:none}
+  #topbar.open .dd-menu{display:block!important;position:static;opacity:1;visibility:visible;transform:none;min-width:0;padding:0;transition:none}
+  #topbar.open .dd-lijst{padding:4px 0 10px;background:none;box-shadow:none;border-radius:0;border-bottom:1px solid rgba(31,42,49,.10)}
+  #topbar.open .dd-lijst a{padding:8px 0 8px 14px}
+  #topbar.open .dd-naam{font-size:18px}
+  #topbar.open #hoofdnav > a:last-child{justify-content:center;margin-top:20px;min-height:52px!important;font-size:16px}
+}
+/* ===== Mobiel: homepage ===== */
+@media (max-width:760px){
+  .m-hero{padding:24px 24px 48px!important;gap:32px!important}
+  .m-stoelcap{margin:4px 0 0!important;font-size:24px!important;white-space:nowrap}
+  .m-foto{aspect-ratio:auto!important;min-height:0!important;height:190px!important}
+  .m-berg-in{padding:0 24px!important;justify-content:center!important}
+  .m-berg-q{height:auto!important;font-size:28px!important;line-height:1.18!important}
+  .m-berg-q br{display:none}
+  .m-sec{padding:64px 24px!important}
+  #hoe.m-sec{padding:0 16px 64px!important}
+  .m-hoe-card{padding:32px 24px!important;gap:28px!important}
+  .m-sec h2{font-size:40px!important}
+  .m-geen-offset{margin-top:0!important}
+  .m-boek{flex:0 0 auto!important;width:100%;max-width:240px;margin:0 auto!important}
+  .m-prijs{font-size:30px!important}
+  #aanvraag-form{padding:24px!important}
+  #aanvraag-form div{min-width:0}
+  #aanvraag-form input:not([type=checkbox]),#aanvraag-form textarea{width:100%}
+  footer{padding:48px 24px!important}
+}
 </style>
 </head>
 <body>
@@ -169,7 +213,8 @@ footer{background:#24323C;padding:56px max(48px,calc((100% - 1144px) / 2)) 52px;
 <div id="topbar" class="topbar">
 <header>
   <a href="index.html" class="logo">Hartuur</a>
-  <nav aria-label="Hoofdmenu">
+  <button class="hamb" type="button" aria-label="Menu openen" aria-expanded="false" aria-controls="hoofdnav"><span></span><span></span><span></span></button>
+  <nav id="hoofdnav" aria-label="Hoofdmenu">
     <a class="nav-link" href="index.html#hoe">Hoe het werkt</a>
     <div class="dd nav-link"><a class="dd-kop" href="index.html#wie">Wie wij zijn <svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 3.5 5 7l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a><div class="dd-menu"><ul class="dd-lijst" aria-label="Gesprekspartners"><li><a href="janco.html"><span><span class="dd-naam">Janco Alblas</span><span class="dd-rol">Traumagericht begeleider</span></span></a></li><li><a href="gert.html" aria-current="page"><span><span class="dd-naam">Gert van Santen</span><span class="dd-rol">Adviseur, coach en auteur</span></span></a></li><li><a href="paul.html"><span><span class="dd-naam">Paul Wisman</span><span class="dd-rol">Psychiater</span></span></a></li><li><a href="guido.html"><span><span class="dd-naam">Guido Rijnja</span><span class="dd-rol">Adviseur en docent</span></span></a></li></ul></div></div>
     <a class="knop" href="index.html?met=gert#aanmelden">Vraag jouw Hartuur aan!</a>
@@ -280,6 +325,17 @@ footer{background:#24323C;padding:56px max(48px,calc((100% - 1144px) / 2)) 52px;
     boxes.forEach(function (b) { var dx = e.clientX - b.x, dy = e.clientY - b.y;
       b.el.style.transform = (Math.abs(dx) < b.rx && Math.abs(dy) < b.ry) ? 'translate(' + clamp(dx * b.k).toFixed(1) + 'px, ' + clamp(dy * b.k).toFixed(1) + 'px)' : ''; }); });
   bar.addEventListener('mouseleave', function () { items.forEach(function (el) { el.style.transform = ''; }); });
+})();
+</script>
+<script>
+(function () {
+  var bar = document.getElementById('topbar'), knop = bar && bar.querySelector('.hamb');
+  if (!knop) return;
+  function zet(open) { bar.classList.toggle('open', open); knop.setAttribute('aria-expanded', open ? 'true' : 'false'); knop.setAttribute('aria-label', open ? 'Menu sluiten' : 'Menu openen'); }
+  knop.addEventListener('click', function () { zet(!bar.classList.contains('open')); });
+  document.getElementById('hoofdnav').addEventListener('click', function (e) { if (e.target.closest('a')) zet(false); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') zet(false); });
+  window.addEventListener('resize', function () { if (window.innerWidth > 760) zet(false); });
 })();
 </script>
 </body>
