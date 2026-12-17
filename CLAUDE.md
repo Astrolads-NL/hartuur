@@ -54,7 +54,7 @@ git push
   9. "Wij geloven in de kracht van een goed gesprek", met het boek en de lijstjes wel/niet
   10. "Vraag jouw Hartuur aan", met prijzen en formulier
   11. Footer
-- Prijzen: €250 voor particulieren en €302,50 voor bedrijven, bedrijfsprijs met "(incl. btw)". Prijzen voor consumenten staan altijd inclusief btw. Er staat bewust geen duoprijs op de site.
+- Prijs: alleen €250 (geen aparte bedrijfsprijs meer, geen "particulier"). Er staat bewust geen duoprijs op de site.
 
 ## Bewuste keuzes (niet terugdraaien zonder te overleggen)
 
@@ -76,6 +76,12 @@ git push
 - Topbar: logo links, hamburgermenu (`.hamb`) rechts. Het menu (`#hoofdnav`) klapt open onder de topbar, met de vier gesprekspartners direct zichtbaar onder "Wie wij zijn". Sluit bij klik op een link, Escape of breder scherm.
 - De mobiele regels staan per pagina in een `@media (max-width:760px)`-blok onderaan de `<style>`, met `m-`-classes op de homepage (`m-sec`, `m-foto`, `m-berg-q`, `m-boek`, ...). Omdat de homepage inline styles heeft, gebruiken die regels `!important`.
 - Zijmarge 24px. Bomen- en bladfoto 190px hoog. Quote in de bergenfoto verticaal gecentreerd. Boek gecentreerd. Polaroids van de heren zonder verspringing.
+
+## Verhalen en vragen
+
+- `public/verhalen.html`: vier voorbeeldverhalen (bron: 'Hartuur verhalen 141226'), elk met een anker (`#eigenlijk-iets-anders`, `#martin-evelien-en-de-zeilboot`, `#de-gebroken-vaas`, `#over-wrok-passie-en-depressie`). De vier vraagblokjes op de homepage linken er met een boekje-icoon ("Voorbeeld: …") naartoe.
+- `public/vragen.html`: lange lijst denkbare vragen (bron: 'Hartuur vragen 141226'), gelinkt onder de blokjes ("Welke vragen doen ertoe? Zie enkele voorbeelden →").
+- "Zo werkt het" heeft een potloodschets (`images/hoe-illustratie.png`: tafel, twee kopjes, zandloper) in de stijl van de stoelen, in plaats van de stockfoto.
 
 ## Nog open
 
