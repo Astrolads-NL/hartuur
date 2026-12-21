@@ -51,7 +51,7 @@ section[id]{scroll-margin-top:80px}
 #topbar.open .hamb span:nth-child(1){transform:rotate(45deg)}
 #topbar.open .hamb span:nth-child(2){opacity:0}
 #topbar.open .hamb span:nth-child(3){transform:rotate(-45deg)}
-@media (max-width:760px){
+@media (max-width:940px){
   #topbar header{padding:10px 24px!important;flex-wrap:nowrap!important}
   .hamb{display:inline-flex}
   #hoofdnav{display:none!important}
@@ -90,9 +90,11 @@ section[id]{scroll-margin-top:80px}
   #aanvraag-form input:not([type=checkbox]),#aanvraag-form textarea{width:100%}
   footer{padding:48px 24px!important}
 }
-.voorbeeld{display:inline-flex;align-items:center;gap:8px;align-self:flex-start;min-height:32px;font-size:14px;color:#A65A3A;text-decoration:none}
+.voorbeeld{display:flex;align-items:flex-start;gap:10px;align-self:stretch;min-height:62px;padding-top:14px;border-top:1px solid #EFE8DC;font-size:14px;line-height:1.4;color:#A65A3A;text-decoration:none}
+.voorbeeld svg{margin-top:1px}
+.voorbeeld-kop{display:block;font-size:12px;font-weight:600;letter-spacing:.04em;color:#8A6A55}
 .voorbeeld em{font-style:italic}
-.voorbeeld:hover span{text-decoration:underline;text-underline-offset:3px}
+.voorbeeld:hover em{text-decoration:underline;text-underline-offset:3px}
 </style>
 </head>
 <body>
@@ -104,7 +106,7 @@ section[id]{scroll-margin-top:80px}
 <a href="#top" aria-label="Hartuur" style="display: inline-flex; align-items: center; gap: 10px; font-family: 'Newsreader', Georgia, serif; font-size: 28px; line-height: 1; color: #1F2A31; text-decoration: none"><img src="images/hartuur-beeldmerk.png" alt="" width="32" height="32" style="display:block;width:32px;height:32px;flex:none;position:relative;top:-3px">Hartuur</a><button class="hamb" type="button" aria-label="Menu openen" aria-expanded="false" aria-controls="hoofdnav"><span></span><span></span><span></span></button>
 <nav id="hoofdnav" aria-label="Hoofdmenu" style="display: flex; flex-wrap: wrap; align-items: center; gap: 32px; font-size: 15px; font-weight: 500">
 <a href="#hoe" style="color: #1F2A31; text-decoration: none">Hoe het werkt</a>
-<div class="dd"><a class="dd-kop" href="#wie">Wie wij zijn <svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 3.5 5 7l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a><div class="dd-menu"><ul class="dd-lijst" aria-label="Gesprekspartners"><li><a href="janco.html"><span><span class="dd-naam">Janco Alblas</span><span class="dd-rol">Traumagericht begeleider</span></span></a></li><li><a href="gert.html"><span><span class="dd-naam">Gert van Santen</span><span class="dd-rol">Adviseur, coach en auteur</span></span></a></li><li><a href="paul.html"><span><span class="dd-naam">Paul Wisman</span><span class="dd-rol">Psychiater</span></span></a></li><li><a href="guido.html"><span><span class="dd-naam">Guido Rijnja</span><span class="dd-rol">Adviseur en docent</span></span></a></li></ul></div></div>
+<div class="dd"><a class="dd-kop" href="#wie">Wie wij zijn <svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 3.5 5 7l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a><div class="dd-menu"><ul class="dd-lijst" aria-label="Gesprekspartners"><li><a href="janco.html"><span><span class="dd-naam">Janco Alblas</span><span class="dd-rol">Traumagericht begeleider</span></span></a></li><li><a href="gert.html"><span><span class="dd-naam">Gert van Santen</span><span class="dd-rol">Adviseur, coach en auteur</span></span></a></li><li><a href="paul.html"><span><span class="dd-naam">Paul Wisman</span><span class="dd-rol">Psychiater</span></span></a></li><li><a href="guido.html"><span><span class="dd-naam">Guido Rijnja</span><span class="dd-rol">Adviseur en docent</span></span></a></li></ul></div></div><div class="dd"><a class="dd-kop" href="vragen.html">Vragen &amp; verhalen <svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 3.5 5 7l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a><div class="dd-menu"><ul class="dd-lijst" aria-label="Vragen en verhalen"><li><a href="vragen.html"><span><span class="dd-naam">Welke vragen doen ertoe?</span><span class="dd-rol">Een greep uit mogelijke vragen</span></span></a></li><li><a href="verhalen.html"><span><span class="dd-naam">Verhalen</span><span class="dd-rol">Vier voorbeelden uit een Hartuur</span></span></a></li></ul></div></div>
 <a href="#aanmelden" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; border-radius: 6px; background: #A65A3A; color: #FFFFFF; text-decoration: none">Vraag jouw Hartuur aan!</a>
 </nav>
 </header>
@@ -142,19 +144,19 @@ section[id]{scroll-margin-top:80px}
 <div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: stretch">
 <div style="flex: 1 1 240px; min-width: 0; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between; gap: 20px; background: #FFFFFF; border: 1px solid #E6DED1; border-radius: 22px 22px 22px 6px; padding: 24px 26px 20px">
 <p style="margin: 0; font-family: 'Newsreader', Georgia, serif; font-size: 22px; line-height: 1.25; color: #1F2A31">“Ik heb het gevoel dat mijn baan niet bij mij past. Wat doe ik?”</p>
-<div style="display: flex; flex-direction: column; gap: 10px"><a class="voorbeeld" href="verhalen.html#eigenlijk-iets-anders" aria-label="Lees het voorbeeldverhaal: Eigenlijk iets anders"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true" style="flex:none"><path d="M3 5.5c2.8-1 5.8-.8 9 1v13c-3.2-1.8-6.2-2-9-1v-13zM21 5.5c-2.8-1-5.8-.8-9 1v13c3.2-1.8 6.2-2 9-1v-13z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg><span>Voorbeeld: <em>Eigenlijk iets anders</em></span></a><p style="margin: 0; font-size: 14px; color: #4A5961">Werk</p></div>
+<div style="display: flex; flex-direction: column; gap: 10px"><a class="voorbeeld" href="verhalen.html#eigenlijk-iets-anders" aria-label="Lees het voorbeeldverhaal: Eigenlijk iets anders"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true" style="flex:none"><path d="M3 5.5c2.8-1 5.8-.8 9 1v13c-3.2-1.8-6.2-2-9-1v-13zM21 5.5c-2.8-1-5.8-.8-9 1v13c3.2-1.8 6.2-2 9-1v-13z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg><span><span class="voorbeeld-kop">Voorbeeldverhaal</span><em>Eigenlijk iets anders</em></span></a><p style="margin: 0; font-size: 14px; color: #4A5961">Werk</p></div>
 </div>
 <div style="flex: 1 1 240px; min-width: 0; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between; gap: 20px; background: #FFFFFF; border: 1px solid #E6DED1; border-radius: 22px 22px 22px 6px; padding: 24px 26px 20px">
 <p style="margin: 0; font-family: 'Newsreader', Georgia, serif; font-size: 22px; line-height: 1.25; color: #1F2A31">“Ik zit vast in een relatie. Hoe kom ik hier uit?”</p>
-<div style="display: flex; flex-direction: column; gap: 10px"><a class="voorbeeld" href="verhalen.html#martin-evelien-en-de-zeilboot" aria-label="Lees het voorbeeldverhaal: Martin, Evelien en de zeilboot"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true" style="flex:none"><path d="M3 5.5c2.8-1 5.8-.8 9 1v13c-3.2-1.8-6.2-2-9-1v-13zM21 5.5c-2.8-1-5.8-.8-9 1v13c3.2-1.8 6.2-2 9-1v-13z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg><span>Voorbeeld: <em>Martin, Evelien en de zeilboot</em></span></a><p style="margin: 0; font-size: 14px; color: #4A5961">Relatie</p></div>
+<div style="display: flex; flex-direction: column; gap: 10px"><a class="voorbeeld" href="verhalen.html#martin-evelien-en-de-zeilboot" aria-label="Lees het voorbeeldverhaal: Martin, Evelien en de zeilboot"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true" style="flex:none"><path d="M3 5.5c2.8-1 5.8-.8 9 1v13c-3.2-1.8-6.2-2-9-1v-13zM21 5.5c-2.8-1-5.8-.8-9 1v13c3.2-1.8 6.2-2 9-1v-13z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg><span><span class="voorbeeld-kop">Voorbeeldverhaal</span><em>Martin, Evelien en de zeilboot</em></span></a><p style="margin: 0; font-size: 14px; color: #4A5961">Relatie</p></div>
 </div>
 <div style="flex: 1 1 240px; min-width: 0; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between; gap: 20px; background: #FFFFFF; border: 1px solid #E6DED1; border-radius: 22px 22px 22px 6px; padding: 24px 26px 20px">
 <p style="margin: 0; font-family: 'Newsreader', Georgia, serif; font-size: 22px; line-height: 1.25; color: #1F2A31">“Mensen vinden mij een autoritaire – slappe – gezellige – leider. Hoe kan ik beter leidinggeven?”</p>
-<div style="display: flex; flex-direction: column; gap: 10px"><a class="voorbeeld" href="verhalen.html#de-gebroken-vaas" aria-label="Lees het voorbeeldverhaal: De gebroken vaas"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true" style="flex:none"><path d="M3 5.5c2.8-1 5.8-.8 9 1v13c-3.2-1.8-6.2-2-9-1v-13zM21 5.5c-2.8-1-5.8-.8-9 1v13c3.2-1.8 6.2-2 9-1v-13z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg><span>Voorbeeld: <em>De gebroken vaas</em></span></a><p style="margin: 0; font-size: 14px; color: #4A5961">Leiderschap</p></div>
+<div style="display: flex; flex-direction: column; gap: 10px"><a class="voorbeeld" href="verhalen.html#de-gebroken-vaas" aria-label="Lees het voorbeeldverhaal: De gebroken vaas"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true" style="flex:none"><path d="M3 5.5c2.8-1 5.8-.8 9 1v13c-3.2-1.8-6.2-2-9-1v-13zM21 5.5c-2.8-1-5.8-.8-9 1v13c3.2-1.8 6.2-2 9-1v-13z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg><span><span class="voorbeeld-kop">Voorbeeldverhaal</span><em>De gebroken vaas</em></span></a><p style="margin: 0; font-size: 14px; color: #4A5961">Leiderschap</p></div>
 </div>
 <div style="flex: 1 1 240px; min-width: 0; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between; gap: 20px; background: #FFFFFF; border: 1px solid #E6DED1; border-radius: 22px 22px 22px 6px; padding: 24px 26px 20px">
 <p style="margin: 0; font-family: 'Newsreader', Georgia, serif; font-size: 22px; line-height: 1.25; color: #1F2A31">“Waar doe ik het nog voor?”</p>
-<div style="display: flex; flex-direction: column; gap: 10px"><a class="voorbeeld" href="verhalen.html#over-wrok-passie-en-depressie" aria-label="Lees het voorbeeldverhaal: Over wrok, passie en depressie"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true" style="flex:none"><path d="M3 5.5c2.8-1 5.8-.8 9 1v13c-3.2-1.8-6.2-2-9-1v-13zM21 5.5c-2.8-1-5.8-.8-9 1v13c3.2-1.8 6.2-2 9-1v-13z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg><span>Voorbeeld: <em>Over wrok, passie en depressie</em></span></a><p style="margin: 0; font-size: 14px; color: #4A5961">Betekenis</p></div>
+<div style="display: flex; flex-direction: column; gap: 10px"><a class="voorbeeld" href="verhalen.html#over-wrok-passie-en-depressie" aria-label="Lees het voorbeeldverhaal: Over wrok, passie en depressie"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true" style="flex:none"><path d="M3 5.5c2.8-1 5.8-.8 9 1v13c-3.2-1.8-6.2-2-9-1v-13zM21 5.5c-2.8-1-5.8-.8-9 1v13c3.2-1.8 6.2-2 9-1v-13z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg><span><span class="voorbeeld-kop">Voorbeeldverhaal</span><em>Over wrok, passie en depressie</em></span></a><p style="margin: 0; font-size: 14px; color: #4A5961">Betekenis</p></div>
 </div>
 </div>
 <div style="display: flex; align-items: flex-start; gap: 12px; margin-top: 36px">
@@ -218,7 +220,7 @@ section[id]{scroll-margin-top:80px}
 <div class="m-hoe-card" style="background: #FFFDF9; border: 1px solid #E6DED1; border-radius: 22px; padding: 56px; display: flex; flex-wrap: wrap; gap: 40px 56px">
 <div style="flex: 1 1 340px; min-width: 0">
 <h2 style="margin: 0 0 36px; font-family: 'Newsreader', Georgia, serif; font-weight: 400; font-size: 48px; line-height: 1.02; letter-spacing: -0.02em">Zo werkt het</h2>
-<img src="images/hoe-illustratie.png" alt="Schets van een tafel met twee kopjes thee en een zandloper" style="display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: contain">
+<img src="images/guido-tafel.jpg" alt="Guido Rijnja in gesprek aan tafel" style="display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: 60% center; border-radius: 16px">
 
 </div>
 <div style="flex: 2 1 560px; min-width: 0">
@@ -433,7 +435,7 @@ section[id]{scroll-margin-top:80px}
   document.getElementById('hoofdnav').addEventListener('click', function (e) { if (e.target.closest('a')) zet(false); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') zet(false); });
   document.addEventListener('click', function (e) { if (bar.classList.contains('open') && !bar.contains(e.target)) zet(false); });
-  window.addEventListener('resize', function () { if (window.innerWidth > 760) zet(false); });
+  window.addEventListener('resize', function () { if (window.innerWidth > 940) zet(false); });
 })();
 </script>
 </body>

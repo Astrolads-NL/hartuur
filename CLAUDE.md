@@ -73,15 +73,16 @@ git push
 
 ## Mobiel (≤ 760px)
 
-- Topbar: logo links, hamburgermenu (`.hamb`) rechts. Het menu (`#hoofdnav`) klapt open onder de topbar, met de vier gesprekspartners direct zichtbaar onder "Wie wij zijn". Sluit bij klik op een link, Escape of breder scherm.
+- Topbar: logo links, hamburgermenu (`.hamb`) rechts, vanaf 940px en smaller (het volledige menu past daaronder niet meer op één regel). Het menu (`#hoofdnav`) klapt open onder de topbar, met de vier gesprekspartners direct zichtbaar onder "Wie wij zijn". Sluit bij klik op een link, Escape of breder scherm.
 - De mobiele regels staan per pagina in een `@media (max-width:760px)`-blok onderaan de `<style>`, met `m-`-classes op de homepage (`m-sec`, `m-foto`, `m-berg-q`, `m-boek`, ...). Omdat de homepage inline styles heeft, gebruiken die regels `!important`.
 - Zijmarge 24px. Bomen- en bladfoto 190px hoog. Quote in de bergenfoto verticaal gecentreerd. Boek gecentreerd. Polaroids van de heren zonder verspringing.
 
 ## Verhalen en vragen
 
 - `public/verhalen.html`: vier voorbeeldverhalen (bron: 'Hartuur verhalen 141226'), elk met een anker (`#eigenlijk-iets-anders`, `#martin-evelien-en-de-zeilboot`, `#de-gebroken-vaas`, `#over-wrok-passie-en-depressie`). De vier vraagblokjes op de homepage linken er met een boekje-icoon ("Voorbeeld: …") naartoe.
+- In het menu staat een tweede dropdown "Vragen & verhalen" met beide pagina's.
 - `public/vragen.html`: lange lijst denkbare vragen (bron: 'Hartuur vragen 141226'), gelinkt onder de blokjes ("Welke vragen doen ertoe? Zie enkele voorbeelden →").
-- "Zo werkt het" heeft een potloodschets (`images/hoe-illustratie.png`: tafel, twee kopjes, zandloper) in de stijl van de stoelen, in plaats van de stockfoto.
+- "Zo werkt het" heeft de foto van Guido aan tafel (`images/guido-tafel.jpg`) in plaats van de stockfoto. Een eigen potloodschets is geprobeerd en afgewezen.
 
 ## Nog open
 

@@ -172,7 +172,7 @@ footer{background:#24323C;padding:56px max(48px,calc((100% - 1144px) / 2)) 52px;
 #topbar.open .hamb span:nth-child(1){transform:rotate(45deg)}
 #topbar.open .hamb span:nth-child(2){opacity:0}
 #topbar.open .hamb span:nth-child(3){transform:rotate(-45deg)}
-@media (max-width:760px){
+@media (max-width:940px){
   #topbar header{padding:10px 24px!important;flex-wrap:nowrap!important}
   .hamb{display:inline-flex}
   #hoofdnav{display:none!important}
@@ -244,7 +244,7 @@ footer{background:#24323C;padding:56px max(48px,calc((100% - 1144px) / 2)) 52px;
   <button class="hamb" type="button" aria-label="Menu openen" aria-expanded="false" aria-controls="hoofdnav"><span></span><span></span><span></span></button>
   <nav id="hoofdnav" aria-label="Hoofdmenu">
     <a class="nav-link" href="index.html#hoe">Hoe het werkt</a>
-    <div class="dd nav-link"><a class="dd-kop" href="index.html#wie">Wie wij zijn <svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 3.5 5 7l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a><div class="dd-menu"><ul class="dd-lijst" aria-label="Gesprekspartners"><li><a href="janco.html"><span><span class="dd-naam">Janco Alblas</span><span class="dd-rol">Traumagericht begeleider</span></span></a></li><li><a href="gert.html"><span><span class="dd-naam">Gert van Santen</span><span class="dd-rol">Adviseur, coach en auteur</span></span></a></li><li><a href="paul.html"><span><span class="dd-naam">Paul Wisman</span><span class="dd-rol">Psychiater</span></span></a></li><li><a href="guido.html"><span><span class="dd-naam">Guido Rijnja</span><span class="dd-rol">Adviseur en docent</span></span></a></li></ul></div></div>
+    <div class="dd nav-link"><a class="dd-kop" href="index.html#wie">Wie wij zijn <svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 3.5 5 7l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a><div class="dd-menu"><ul class="dd-lijst" aria-label="Gesprekspartners"><li><a href="janco.html"><span><span class="dd-naam">Janco Alblas</span><span class="dd-rol">Traumagericht begeleider</span></span></a></li><li><a href="gert.html"><span><span class="dd-naam">Gert van Santen</span><span class="dd-rol">Adviseur, coach en auteur</span></span></a></li><li><a href="paul.html"><span><span class="dd-naam">Paul Wisman</span><span class="dd-rol">Psychiater</span></span></a></li><li><a href="guido.html"><span><span class="dd-naam">Guido Rijnja</span><span class="dd-rol">Adviseur en docent</span></span></a></li></ul></div></div><div class="dd nav-link"><a class="dd-kop" href="vragen.html">Vragen &amp; verhalen <svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 3.5 5 7l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a><div class="dd-menu"><ul class="dd-lijst" aria-label="Vragen en verhalen"><li><a href="vragen.html"><span><span class="dd-naam">Welke vragen doen ertoe?</span><span class="dd-rol">Een greep uit mogelijke vragen</span></span></a></li><li><a href="verhalen.html" aria-current="page"><span><span class="dd-naam">Verhalen</span><span class="dd-rol">Vier voorbeelden uit een Hartuur</span></span></a></li></ul></div></div>
     <a class="knop" href="index.html#aanmelden">Vraag jouw Hartuur aan!</a>
   </nav>
 </header>
@@ -351,7 +351,7 @@ footer{background:#24323C;padding:56px max(48px,calc((100% - 1144px) / 2)) 52px;
   document.getElementById('hoofdnav').addEventListener('click', function (e) { if (e.target.closest('a')) zet(false); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') zet(false); });
   document.addEventListener('click', function (e) { if (bar.classList.contains('open') && !bar.contains(e.target)) zet(false); });
-  window.addEventListener('resize', function () { if (window.innerWidth > 760) zet(false); });
+  window.addEventListener('resize', function () { if (window.innerWidth > 940) zet(false); });
 })();
 </script>
 </body>
