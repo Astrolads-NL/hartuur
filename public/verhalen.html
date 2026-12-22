@@ -234,6 +234,10 @@ footer{background:#24323C;padding:56px max(48px,calc((100% - 1144px) / 2)) 52px;
 .vragenlijst{columns:2 360px;column-gap:56px;margin:0;padding:0 0 96px;list-style:none}
 .vragenlijst li{break-inside:avoid;padding:16px 0;border-top:1px solid rgba(31,42,49,.14);font-family:'Newsreader',Georgia,serif;font-size:21px;line-height:1.35;color:#1F2A31}
 @media (max-width:760px){.verhaal{padding:56px 0}.verhaal h2{font-size:36px}.pagina-kop p{font-size:20px}.vragenlijst li{font-size:19px}}
+.band{width:100%;aspect-ratio:32/9;min-height:320px;overflow:hidden;margin:0 0 8px}
+.band img{display:block;width:100%;height:100%;object-fit:cover}
+@media (max-width:760px){.band{aspect-ratio:auto;min-height:0;height:190px}}
+.band + main > .verhaal:first-child,.band + main > article:first-of-type{border-top:0}
 </style>
 </head>
 <body>
@@ -258,6 +262,10 @@ footer{background:#24323C;padding:56px max(48px,calc((100% - 1144px) / 2)) 52px;
     <p>Hoe een Hartuur kan lopen: vier korte verhalen, opgeschreven door onze gesprekspartners.</p>
     <ul class="inhoud"><li><a href="#eigenlijk-iets-anders">Eigenlijk iets anders</a></li><li><a href="#martin-evelien-en-de-zeilboot">Martin, Evelien en de zeilboot</a></li><li><a href="#de-gebroken-vaas">De gebroken vaas</a></li><li><a href="#over-wrok-passie-en-depressie">Over wrok, passie en depressie</a></li></ul>
   </header>
+</main>
+<div class="band"><img src="images/blad.jpg" alt="Close-up van een groen blad" style="object-position:center 90%" loading="lazy"></div>
+<main class="wrap">
+
 
   <article class="verhaal" id="eigenlijk-iets-anders">
     <p class="verhaal-label">Bij de vraag over werk</p>
@@ -281,7 +289,11 @@ footer{background:#24323C;padding:56px max(48px,calc((100% - 1144px) / 2)) 52px;
 <div class="bespreking"><p class="bespreking-kop">Bespreking</p><p>Er was duidelijk een dilemma, wel of niet varen in het weekend, keuzes maken en compromissen sluiten. Er was ook duidelijk passie. Bij Martin. Achteraf had ik tijd moeten besteden om te zoeken naar een passie bij Evelien. Soms moet je in zo'n gesprek diep graven om een verborgen passie aan het licht te brengen en soms lijkt het of iemand helemaal geen passie heeft. Dan zou een deel van het advies aan haar zijn om een passie te ontwikkelen. Stel dat ze liefde opvat voor de opera. Dan kan ze een weekend op het water verdragen omdat ze kort daarna samen een opera bezoeken. Dat Martin in slaap valt tijdens de voorstelling maakt de ruil alleen maar aardiger.</p></div>
     <a class="verhaal-auteur" href="paul.html"><img src="images/paul.jpg" alt=""><span>Opgeschreven door <strong>Paul Wisman</strong></span></a>
   </article>
-  <article class="verhaal" id="de-gebroken-vaas">
+  
+</main>
+<div class="band"><img src="images/bergen.jpg" alt="Bergsilhouetten boven het water" style="object-position:center center" loading="lazy"></div>
+<main class="wrap">
+<article class="verhaal" id="de-gebroken-vaas">
     <p class="verhaal-label">Bij de vraag over leiderschap</p>
     <p class="verhaal-vraag">“Mensen vinden mij een autoritaire – slappe – gezellige – leider. Hoe kan ik beter leidinggeven?”</p>
     <h2>De gebroken vaas</h2>

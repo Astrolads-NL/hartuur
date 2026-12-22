@@ -231,9 +231,13 @@ footer{background:#24323C;padding:56px max(48px,calc((100% - 1144px) / 2)) 52px;
 .verhaal-auteur{display:inline-flex;align-items:center;gap:14px;margin-top:28px;text-decoration:none;font-size:15px;color:#2B3943}
 .verhaal-auteur img{width:48px;height:48px;border-radius:50%;object-fit:cover;object-position:center 30%}
 .verhaal-auteur:hover strong{text-decoration:underline;text-underline-offset:4px}
-.vragenlijst{columns:2 360px;column-gap:56px;margin:0;padding:0 0 96px;list-style:none}
+.vragenlijst{columns:2 360px;column-gap:56px;margin:0;padding:64px 0 96px;list-style:none}
 .vragenlijst li{break-inside:avoid;padding:16px 0;border-top:1px solid rgba(31,42,49,.14);font-family:'Newsreader',Georgia,serif;font-size:21px;line-height:1.35;color:#1F2A31}
 @media (max-width:760px){.verhaal{padding:56px 0}.verhaal h2{font-size:36px}.pagina-kop p{font-size:20px}.vragenlijst li{font-size:19px}}
+.band{width:100%;aspect-ratio:32/9;min-height:320px;overflow:hidden;margin:0 0 8px}
+.band img{display:block;width:100%;height:100%;object-fit:cover}
+@media (max-width:760px){.band{aspect-ratio:auto;min-height:0;height:190px}}
+.band + main > .verhaal:first-child,.band + main > article:first-of-type{border-top:0}
 </style>
 </head>
 <body>
@@ -257,6 +261,10 @@ footer{background:#24323C;padding:56px max(48px,calc((100% - 1144px) / 2)) 52px;
     <h1>Welke vragen doen ertoe?</h1>
     <p>Een greep uit de vragen waarmee je bij een Hartuur terecht kunt. Groot of klein, dat maakt niet uit.</p>
   </header>
+</main>
+<div class="band"><img src="images/bomenrij.jpg" alt="Bomenrij in de mist" style="object-position:center 68%" loading="lazy"></div>
+<main class="wrap">
+
   <ul class="vragenlijst">
     <li>Ik heb conflicten met collega's, bazen, vrienden</li>
     <li>Ik heb moeite met mijzelf</li>
