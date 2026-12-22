@@ -80,7 +80,7 @@ git push
 ## Verhalen en vragen
 
 - `public/verhalen.html`: vier voorbeeldverhalen (bron: 'Hartuur verhalen 141226'), elk met een anker (`#eigenlijk-iets-anders`, `#martin-evelien-en-de-zeilboot`, `#de-gebroken-vaas`, `#over-wrok-passie-en-depressie`). De vier vraagblokjes op de homepage linken er met een boekje-icoon ("Voorbeeld: …") naartoe.
-- Beide pagina's hebben brede natuurfoto's als in de homepage (`.band`): Verhalen het blad onder de kop en de bergen tussen verhaal 2 en 3, Vragen de bomenrij onder de kop.
+- Beide pagina's hebben brede foto's (`.band`), bewust andere dan op de homepage: Verhalen het bankje aan zee onder de kop en de vlotten tussen verhaal 2 en 3, Vragen de paraplu op de muur onder de kop. Deze foto's zijn maar 640px breed; vervangen door originelen zodra die er zijn.
 - In het menu staat een tweede dropdown "Vragen & verhalen" met beide pagina's.
 - `public/vragen.html`: lange lijst denkbare vragen (bron: 'Hartuur vragen 141226'), bereikbaar via het menu "Vragen & verhalen" (de losse link onder de blokjes is bewust weggehaald).
 - "Zo werkt het" heeft een potloodschets van een trap met vier treden (`images/hoe-trap.png`), in de stijl van de stoelen: vier treden voor de vier stappen. Eerder geprobeerd en afgewezen: tafel met kopjes en zandloper, en de foto van Guido aan tafel.
