@@ -81,6 +81,7 @@ git push
 
 - `public/verhalen.html`: vier voorbeeldverhalen (bron: 'Hartuur verhalen 141226'), elk met een anker (`#eigenlijk-iets-anders`, `#martin-evelien-en-de-zeilboot`, `#de-gebroken-vaas`, `#over-wrok-passie-en-depressie`). De vier vraagblokjes op de homepage linken er met een boekje-icoon ("Voorbeeld: …") naartoe.
 - Beide pagina's hebben brede foto's (`.band`), bewust andere dan op de homepage: Verhalen het bankje aan zee onder de kop en de vlotten tussen verhaal 2 en 3, Vragen de paraplu op de muur onder de kop. De originelen zijn maar 640px breed; ze zijn met AI-upscaling (EDSR x2) naar 1600px gebracht, licht verscherpt en met een fijne korrel, zodat ze over de volle breedte niet wazig ogen.
+- De leiderschapsvraag ("autoritaire – slappe – gezellige – leider") staat bewust zo, met streepjes. De verbeterde typefouten in de verhalen zijn door de schrijvers goedgekeurd.
 - In het menu staat een tweede dropdown "Vragen & verhalen" met beide pagina's.
 - `public/vragen.html`: lange lijst denkbare vragen (bron: 'Hartuur vragen 141226'), bereikbaar via het menu "Vragen & verhalen" (de losse link onder de blokjes is bewust weggehaald).
 - "Zo werkt het" heeft een potloodschets van een trap met vier treden (`images/hoe-trap.png`), in de stijl van de stoelen: vier treden voor de vier stappen. Eerder geprobeerd en afgewezen: tafel met kopjes en zandloper, en de foto van Guido aan tafel.
@@ -92,5 +93,5 @@ git push
 - [ ] De originele landschapsfoto's in hoge resolutie.
 - [x] Klaar voor livegang: `noindex` weg, echte titel, meta description, OG-tags (titel/omschrijving) en de favicon (transparante terracotta PNG `images/favicon.png` en `favicon-32.png`; `apple-touch-icon.png` is ivoor op terracotta) op alle pagina's.
 - [ ] Deelplaatje (`og:image`) toevoegen zodra het domein vastligt; dat moet een volledige URL zijn.
-- [ ] Eigen domein koppelen in Netlify: www.hartuur.nl als primary, A-record `@` → 75.2.60.5, CNAME `www` → hartuur.netlify.app. MX/TXT-records voor de mail laten staan.
+- [x] Eigen domein gekoppeld (hartuur.nl, DNS bij TransIP): www.hartuur.nl als primary, A-record `@` → 75.2.60.5, CNAME `www` → hartuur.netlify.app. MX/TXT-records voor de mail laten staan.
 - [ ] Nakijken of de zin "Kies je er twee? Dan wordt het een duo-gesprek." blijft, nu er geen duoprijs meer op de site staat.
