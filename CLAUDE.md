@@ -86,7 +86,7 @@ git push
 
 ## Nog open
 
-- [ ] WhatsApp: "App met Janco" en "App met Guido" werken (wa.me-links met een klaargezet berichtje). Gert en Paul gaan nog naar het formulier tot hun nummers er zijn. "Of app ons direct" en "Stuur een WhatsApp" gaan naar #wie, zodat je daar zelf iemand kiest.
+- [x] WhatsApp: alle vier de "App met …"-knoppen openen een chat (wa.me) met een klaargezet berichtje. "Of app ons direct" en "Stuur een WhatsApp" gaan naar #wie, zodat je daar zelf iemand kiest.
 - [ ] Mailadres is `info@hartuur.nl` (staat in de footer). Zet de mailmelding van het formulier naar dat adres; de ontvanger moet de bevestigingsmail van Netlify accepteren.
 - [ ] De originele landschapsfoto's in hoge resolutie.
 - [x] Klaar voor livegang: `noindex` weg, echte titel, meta description, OG-tags (titel/omschrijving) en de favicon (transparante terracotta PNG `images/favicon.png` en `favicon-32.png`; `apple-touch-icon.png` is ivoor op terracotta) op alle pagina's.
