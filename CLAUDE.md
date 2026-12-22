@@ -82,7 +82,7 @@ git push
 - `public/verhalen.html`: vier voorbeeldverhalen (bron: 'Hartuur verhalen 141226'), elk met een anker (`#eigenlijk-iets-anders`, `#martin-evelien-en-de-zeilboot`, `#de-gebroken-vaas`, `#over-wrok-passie-en-depressie`). De vier vraagblokjes op de homepage linken er met een boekje-icoon ("Voorbeeld: …") naartoe.
 - In het menu staat een tweede dropdown "Vragen & verhalen" met beide pagina's.
 - `public/vragen.html`: lange lijst denkbare vragen (bron: 'Hartuur vragen 141226'), bereikbaar via het menu "Vragen & verhalen" (de losse link onder de blokjes is bewust weggehaald).
-- "Zo werkt het" heeft de foto van Guido aan tafel (`images/guido-tafel.jpg`) in plaats van de stockfoto. Een eigen potloodschets is geprobeerd en afgewezen.
+- "Zo werkt het" heeft een potloodschets van een trap met vier treden (`images/hoe-trap.png`), in de stijl van de stoelen: vier treden voor de vier stappen. Eerder geprobeerd en afgewezen: tafel met kopjes en zandloper, en de foto van Guido aan tafel.
 
 ## Nog open
 
